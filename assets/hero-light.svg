@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="t d">
+<title id="t">Mina Eissa, backend engineer</title>
+<desc id="d">Two cashiers try to sell the last item at once. The stock row is locked, the first sale succeeds and the second is told it is sold out.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#1f2328}
+.m{fill:#59636e} .a{fill:#0b7a5c} .b{fill:#a84f08}
+.dot,.q1,.la,.lb{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.dot,.q0,.q1,.la,.lb,.ra,.rb{animation:9s linear infinite both}
+.da{animation-name:da} .db{animation-name:db} .q1{animation-name:q1} .q0{animation-name:q0}
+.la{animation-name:la} .lb{animation-name:lb} .ra{animation-name:ra} .rb{animation-name:rb}
+}
+@keyframes da{0%{opacity:1;transform:translateX(0)}12%,32%{opacity:1;transform:translateX(171px)}42%{opacity:1;transform:translateX(436px)}43%,100%{opacity:0;transform:translateX(436px)}}
+@keyframes db{0%,3%{opacity:1;transform:translateX(0)}15%,48%{opacity:1;transform:translateX(171px)}58%{opacity:1;transform:translateX(436px)}59%,100%{opacity:0;transform:translateX(436px)}}
+@keyframes q1{0%,26%{opacity:1}27%,100%{opacity:0}}
+@keyframes q0{0%,26%{opacity:0}27%,100%{opacity:1}}
+@keyframes la{0%,12%{opacity:0}13%,32%{opacity:1}33%,100%{opacity:0}}
+@keyframes lb{0%,33%{opacity:0}34%,48%{opacity:1}49%,100%{opacity:0}}
+@keyframes ra{0%,42%{opacity:0}44%,97%{opacity:1}100%{opacity:0}}
+@keyframes rb{0%,58%{opacity:0}60%,97%{opacity:1}100%{opacity:0}}
+</style>
+<text x="2" y="66" font-size="60" font-weight="700" letter-spacing="-1.5">Mina Eissa</text>
+<text x="2" y="112" font-size="25" class="m">Backend engineer. I build systems that stay</text>
+<text x="2" y="145" font-size="25" class="m">correct when everyone clicks at once.</text>
+<g stroke="#c4ccd4" stroke-width="2"><path d="M156 240H330M156 326H330M510 240H596M510 326H596"/></g>
+<rect x="330" y="196" width="180" height="174" rx="10" fill="#f6f8fa" stroke="#c4ccd4" stroke-width="2"/>
+<text x="2" y="248" font-size="24" font-weight="600">Cashier A</text>
+<text x="2" y="334" font-size="24" font-weight="600">Cashier B</text>
+<text x="420" y="228" font-size="20" text-anchor="middle" class="m">items left</text>
+<text x="420" y="308" font-size="76" font-weight="700" text-anchor="middle" class="q1">1</text>
+<text x="420" y="308" font-size="76" font-weight="700" text-anchor="middle" class="q0">0</text>
+<text x="420" y="348" font-size="20" font-weight="600" text-anchor="middle" class="la a">locked by A</text>
+<text x="420" y="348" font-size="20" font-weight="600" text-anchor="middle" class="lb b">locked by B</text>
+<g class="ra"><text x="612" y="248" font-size="24" font-weight="700" class="a">Sold</text></g>
+<g class="rb"><text x="612" y="334" font-size="24" font-weight="700" class="b">Sold out</text></g>
+<circle class="dot da a" cx="159" cy="240" r="9"/>
+<circle class="dot db b" cx="159" cy="326" r="9"/>
+</svg>
